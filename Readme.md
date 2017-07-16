@@ -20,7 +20,7 @@ You should download the data from [Kaggle](https://www.kaggle.com/giantuji/UjiIn
 
 ```
 sunner@sunner-pc:~/loc/$ ls
-abstract_model.py  data_helper.py  dl_model.py  main.py  ml_model.py  Readme.md  test1.py  TrainingData.csv  ValidationData.csv
+abstract_model.py  data_helper.py  dl_model.py  main.py  ml_model.py  Readme.md  TrainingData.csv  ValidationData.csv
 ```
 
 Notice
