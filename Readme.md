@@ -19,9 +19,8 @@ Train by Yourself
 You should download the data from [Kaggle](https://www.kaggle.com/giantuji/UjiIndoorLoc). Next, depress the file and put them in the same folder.     
 
 ```
-sunner@sunner-pc:~/Save/loc$ ls
+$ ls
 abstract_model.py  data_helper.py  dl_model.py  main.py  ml_model.py  Readme.md  test1.py  TrainingData.csv  ValidationData.csv
-sunner@sunner-pc:~/Save/loc$
 ```
 
 Notice
