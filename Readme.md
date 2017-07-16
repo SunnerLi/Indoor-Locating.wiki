@@ -9,3 +9,6 @@ Result
 |Model type|Error value|
 |---|---|
 |SVM|30000|
+
+|Model type|SVM|Random forest|Gradient boosting tree|DNN|
+|Error value|30000|20000|50000|200000|
