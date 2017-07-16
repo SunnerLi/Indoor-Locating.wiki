@@ -12,7 +12,7 @@ Result
 
 |Model type|SVM|Random forest|Gradient boosting tree|DNN|
 |---|---|---|---|---|
-|Error value|58786.3544068|22390.678712|45143.2467708|234203.362594|
+|Error value|58786.35|22390.67|45143.24|234203.36|
 
 Notice
 ---
