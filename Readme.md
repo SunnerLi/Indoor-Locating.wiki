@@ -10,3 +10,7 @@ Result
 |Model type|SVM|Random forest|Gradient boosting tree|DNN|
 |---|---|---|---|---|
 |Error value|30000|20000|50000|200000|
+
+Notice
+---
+The code might not be accepted by Kaggle submission mechanism since it use some deep learning model. (For example, tensorlayer) What's more, the version of python is 2.7 while the 3+ version are accepted on the platform.    
