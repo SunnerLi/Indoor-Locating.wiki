@@ -6,9 +6,6 @@ This repository try to build the model that can solve the indoor location proble
 
 Result
 ---
-|Model type|Error value|
-|---|---|
-|SVM|30000|
 
 |Model type|SVM|Random forest|Gradient boosting tree|DNN|
 |---|---|---|---|---|
