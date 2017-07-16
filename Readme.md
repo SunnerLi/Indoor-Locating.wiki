@@ -6,6 +6,6 @@ This repository try to build the model that can solve the indoor location proble
 
 Result
 ---
-+-----+-----+
-+a+b+
-+---+---+
+|Model type|Error value|
+|---|---|
+|SVM|30000|
