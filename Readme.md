@@ -1,4 +1,7 @@
 ## The Practice of UjiIndoorLoc Dataset
+[![Packagist](https://img.shields.io/badge/Tensorflow-1.2.1-blue.svg)]()
+[![Packagist](https://img.shields.io/badge/Tensorlayer-1.5.4-blue.svg)]()
+[![Packagist](https://img.shields.io/badge/Scikit_learn-0.17-blue.svg)]()</br>   
 
 Abstract    
 ---
